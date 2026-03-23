@@ -347,6 +347,37 @@ input {
   outline: none;
 }
 
+.phone-wrapper {
+  position: relative;
+  display: block;
+}
+
+.phone-wrapper input {
+  padding-right: 40px;
+}
+
+.phone-clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  background: transparent;
+  border: none;
+  color: #d4d4d4;
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.phone-clear:hover {
+  color: white;
+}
+
 /* footer */
 
 .footer {

@@ -28,9 +28,30 @@ filterItems.forEach((item) => {
 const car = document.getElementById('car');
 const nameInput = document.getElementById('name');
 const phone = document.getElementById('phone');
+const phoneClear = document.getElementById('phone-clear');
 const phoneHint = document.getElementById('phone-hint');
 const button = document.getElementById('order-action');
 const message = document.getElementById('form-message');
+
+// ===== Показ/скрытие кнопки очистки =====
+function updateClearButton() {
+  if (phone.value && phone.value !== '+') {
+    phoneClear.style.display = 'flex';
+  } else {
+    phoneClear.style.display = 'none';
+  }
+}
+
+phone.addEventListener('input', updateClearButton);
+
+// ===== Очистка поля телефона =====
+phoneClear.addEventListener('click', () => {
+  phone.value = '';
+  phoneHint.textContent = '';
+  phone.style.border = '2px solid white';
+  phoneClear.style.display = 'none';
+  phone.focus();
+});
 
 // ===== Страны =====
 const countries = [
@@ -113,6 +134,7 @@ phone.addEventListener('input', () => {
 
   if (!digits) {
     phoneHint.textContent = '';
+    updateClearButton();
     return;
   }
 
@@ -124,6 +146,8 @@ phone.addEventListener('input', () => {
   } else {
     phoneHint.textContent = '🌍 Неизвестная страна';
   }
+  
+  updateClearButton();
 });
 
 // ===== Валидация формы =====
@@ -157,5 +181,6 @@ button.addEventListener('click', () => {
 
     fields.forEach((field) => (field.el.value = ''));
     phoneHint.textContent = '';
+    updateClearButton();
   }
 });
