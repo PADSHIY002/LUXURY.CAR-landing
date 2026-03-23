@@ -1,0 +1,87 @@
+<article class="car">
+              <img src="https://testologia.ru/cars-images/10.png" alt="car" />
+              <div class="car-details">
+                <h4>Audi R8 Blue</h4>
+                <p>
+                  Суперкар, созданный для влюбленных в скорость. Audi R8 Blue:
+                  полный привод, 570 л.с. и потрясающий дизайн.
+                </p>
+                <div class="car-action">
+                  <ul>
+                    <li>
+                      <div class="car-period">на 1 сутки</div>
+                      <div class="car-price">2000 $</div>
+                    </li>
+
+                    <li>
+                      <div class="car-period">на 1-3 суток</div>
+                      <div class="car-price">1850 $ <span>/сут</span></div>
+                    </li>
+
+                    <li>
+                      <div class="car-period">на 3+ суток</div>
+                      <div class="car-price">1600 $ <span>/сут</span></div>
+                    </li>
+                  </ul>
+
+                  <a href="#" class="button white-button">Забранировать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="car">
+              <img src="https://testologia.ru/cars-images/11.png" alt="car" />
+              <div class="car-details">
+                <h4>Chevrolet Corvette White</h4>
+                <p>
+                  Классическая мощь в изысканном цвете. Chevrolet Corvette
+                  White: мощность, динамика и стиль для настоящих ценителей.
+                </p>
+                <div class="car-action">
+                  <ul>
+                    <li>
+                      <div class="car-period">на 1 сутки</div>
+                      <div class="car-price">1350 $</div>
+                    </li>
+
+                    <li>
+                      <div class="car-period">на 1-3 суток</div>
+                      <div class="car-price">1200 $ <span>/сут</span></div>
+                    </li>
+
+                    <li>
+                      <div class="car-period">на 3+ суток</div>
+                      <div class="car-price">1000 $ <span>/сут</span></div>
+                    </li>
+                  </ul>
+
+                  <a href="#" class="button white-button">Забранировать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="car">
+              <img src="https://testologia.ru/cars-images/12.png" alt="car" />
+              <div class="car-details">
+                <h4>Ford Mustang Convertible Black</h4>
+                <p>
+                  Легенда в открытом формате. Ford Mustang Convertible Black:
+                  450 л.с., культовый стиль и свобода под открытым небом.
+                </p>
+                <div class="car-action">
+                  <ul>
+                    <li>
+                      <div class="car-period">на 1 сутки</div>
+                      <div class="car-price">1250 $</div>
+                    </li>
+
+                    <li>
+                      <div class="car-period">на 1-3 суток</div>
+                      <div class="car-price">1150 $ <span>/сут</span></div>
+                    </li>
+
+                    <li>
+                      <div class="car-period">на 3+ суток</div>
+                      <div class="car-price">1000 $ <span>/сут</span></div>
+                    </li>
+                  </ul>
