@@ -398,3 +398,310 @@ input {
   letter-spacing: normal;
   text-transform: uppercase;
 }
+
+/* ===== АДАПТИВНЫЕ СТИЛИ ===== */
+
+/* Планшеты и smaller */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 20px;
+  }
+  
+  .menu {
+    margin-left: 50px;
+  }
+  
+  .menu ul {
+    gap: 30px;
+  }
+  
+  .black-block {
+    width: 300px;
+    height: 600px;
+    right: calc(50% - 500px);
+  }
+  
+  .main-info h1 {
+    font-size: 50px;
+  }
+  
+  .main-image {
+    width: 400px;
+    right: -400px;
+    top: 100px;
+  }
+  
+  .cars h2 {
+    font-size: 45px;
+  }
+  
+  .cars-content {
+    flex-direction: column;
+  }
+  
+  .cars-filter {
+    margin-right: 0;
+    margin-bottom: 30px;
+    position: static;
+  }
+  
+  .cars-filter ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .cars-filter ul li {
+    width: auto;
+    padding: 10px 15px;
+  }
+  
+  .car {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .car img {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .car-details {
+    margin-left: 0;
+    margin-top: 20px;
+    width: 100%;
+  }
+  
+  .car-details p {
+    height: auto;
+  }
+  
+  .car-action ul {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+  
+  .order .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .order img {
+    position: static;
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 30px;
+  }
+  
+  .order form {
+    margin-left: 0;
+    max-width: 100%;
+  }
+  
+  .order h3 {
+    font-size: 45px;
+    text-align: center;
+  }
+  
+  .order p {
+    text-align: center;
+    max-width: 100%;
+  }
+  
+  .order-form {
+    width: 100%;
+  }
+}
+
+/* Мобильные устройства */
+@media (max-width: 768px) {
+  /* Header */
+  .header {
+    padding: 20px 0;
+  }
+  
+  .header .container {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .logo img {
+    max-width: 80px;
+  }
+  
+  .menu {
+    order: 3;
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+    margin-top: 15px;
+  }
+  
+  .menu ul {
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .menu ul a {
+    font-size: 12px;
+  }
+  
+  .phone {
+    font-size: 12px;
+  }
+  
+  /* Main content */
+  .main-content {
+    padding-top: 30px;
+    padding-bottom: 50px;
+  }
+  
+  .main-info {
+    max-width: 100%;
+  }
+  
+  .main-info h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  
+  .main-info p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    max-width: 100%;
+  }
+  
+  .main-image {
+    position: static;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+  }
+  
+  .black-block {
+    display: none;
+  }
+  
+  /* Cars */
+  .cars {
+    padding: 60px 0;
+  }
+  
+  .cars h2 {
+    font-size: 32px;
+    text-align: center;
+  }
+  
+  .cars-content {
+    padding-top: 30px;
+  }
+  
+  .cars-filter ul {
+    justify-content: center;
+  }
+  
+  .cars-filter ul li {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+  
+  .car {
+    padding: 15px;
+  }
+  
+  .car-details h4 {
+    font-size: 22px;
+  }
+  
+  .car-details p {
+    font-size: 14px;
+  }
+  
+  .car-action ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .car-period {
+    font-size: 14px;
+  }
+  
+  .car-price {
+    font-size: 20px;
+  }
+  
+  /* Order */
+  .order {
+    padding: 60px 0;
+  }
+  
+  .order h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  
+  .order p {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .order-form input {
+    height: 50px;
+    padding: 15px;
+    font-size: 14px;
+  }
+  
+  .button {
+    width: 100%;
+    height: 50px;
+    font-size: 18px;
+    padding: 15px;
+  }
+  
+  /* Footer */
+  .footer {
+    padding: 30px 0;
+  }
+  
+  .footer .container {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .logo img {
+    max-width: 80px;
+  }
+  
+  .rights {
+    font-size: 12px;
+  }
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 480px) {
+  .main-info h1 {
+    font-size: 28px;
+  }
+  
+  .main-info p {
+    font-size: 14px;
+  }
+  
+  .cars h2 {
+    font-size: 26px;
+  }
+  
+  .order h3 {
+    font-size: 26px;
+  }
+  
+  .car-details h4 {
+    font-size: 18px;
+  }
+}
